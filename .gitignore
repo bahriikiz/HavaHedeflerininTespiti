@@ -1,0 +1,29 @@
+# --- 1. Python Gereksizleri ---
+__pycache__/
+*.py[cod]
+
+# --- 2. Sanal Ortam (Görüntüde yok ama garanti olsun) ---
+venv/
+env/
+.venv/
+
+# --- 3. Veri ve Test Klasörleri (YÜKLENMEMELİ) ---
+data/
+test_assets/
+test_results/
+
+# --- 4. Modeller ve Ağırlık Dosyaları ---
+# Hem 'models' klasörünü hem de ana dizindeki .pt dosyalarını engeller
+models/
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# --- 5. IDE ve Editör Ayarları ---
+.vscode/
+.idea/
+
+# --- 6. Diğer Gereksiz Dosyalar ---
+.DS_Store
+*.log
